@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "iostream": "cpp",
+        "map": "cpp",
+        "xtree": "cpp",
+        "vector": "cpp",
+        "unordered_map": "cpp",
+        "ostream": "cpp",
+        "xutility": "cpp",
+        "utility": "cpp"
+    }
+}

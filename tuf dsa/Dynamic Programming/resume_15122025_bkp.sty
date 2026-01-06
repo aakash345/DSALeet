@@ -1,0 +1,218 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    \textbf{\Huge \scshape AAKASH GUPTA} \\ \vspace{1pt}
+    \small 9172006966 $|$ \href{mailto:aakagupta375@gmail.com}{\underline{aakagupta375@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/aakash-gupta-17283a196/}{\underline{linkedin.com/in/aakashgupta}} $|$
+    \href{https://github.com/aakash345}{\underline{github.com/aakash345}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Thakur College of Engineering \& Technology}{Mumbai, India}
+      {Bachelor of Engineering in Computer Science, Honors in Artificial Intelligence}{Aug 2019 -- May 2023}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Oracle}{June 2023 -- Present}
+      {Software Engineer – Full Stack Developer}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Engineered comprehensive retail and corporate banking solutions for Banking Clients HDFC, Natixis, and YESBank in the Oracle Banking Digital Experience (OBDX) team.}
+        \resumeItem{Designed functionality for seamless dashboard switching, integrated REST APIs for account data retrieval, streamlined performance to manage 1,000+ bulk accounts, and reduced data retrieval time by 25\%.}
+        \resumeItem{Spearheaded end-to-end development of onboarding and transaction monitoring systems, leveraging REST APIs to evaluate transaction risks, decreasing fraudulent activities by 40\%.}
+        % \resumeItem{Corporate Banking and Retail Banking Implementation - Improved the banking experience for 1000+ corporations and 10,000+ premium customers.}
+      \resumeItemListEnd
+
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {MDR Consultants}{Dec 2022 -- April 2023}
+      {Software Development Intern}{Mumbai, India}
+      \resumeItemListStart
+        \resumeItem{Created and maintained Django-based web applications for automating document workflows, enhancing operational efficiency. Deployed scalable applications on AWS, ensuring secure and reliable operations.}
+        \resumeItem{Diagnosed and resolved system bottlenecks, increasing application performance by over 30\%.}
+
+    \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{Pet Ambience} $|$ \emph{Python, Django, React, PostgreSQL, BERT, Heroku}}{}
+          \resumeItemListStart
+            \resumeItem{Designed a full-stack platform for pet adoption, caretaking, and product sales, acquiring 150+ users in the first month. Incorporated a real-time chat feature using a fine-tuned BERT model, achieving 95\% profanity moderation accuracy. Built a scalable backend using Django and PostgreSQL, deploying on Heroku Cloud.}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{Enterprise Banking Application} $|$ \emph{Java, Spring Boot, Hibernate, SQL, Git}}{}
+          \resumeItemListStart
+            \resumeItem{Built a scalable banking system with Java and Spring Boot, enhancing transaction speed by 20\%. Strengthened authentication with Spring Security and optimized database queries, reducing execution time by 30\%.}
+          \resumeItemListEnd
+        \resumeProjectHeading
+          {\textbf{Desture} $|$ \emph{Python, Tkinter, Tensorflow, MySQL, Git, Mediapipe}}{}
+          \resumeItemListStart
+            \resumeItem{Developed an AI model for an application that enables users to perform various daily operations on their PCs or laptops using simple gestures, creating an intuitive human-computer interaction interface.}
+          \resumeItemListEnd
+    \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Java, Python, C/C++, SQL (MySQL, Oracle DB, SQL Server), JavaScript, HTML} \\
+     \textbf{Frameworks \& Libraries}{: Django, Spring, J2EE, TensorFlow, BERT} \\
+     \textbf{Developer Tools}{: Git, Github, Subversion, Eclipse, VSCode, Postman, SoapUI, SQL Developer, TigerVNC, Burp Suite} \\
+     \textbf{Web Technologies}{: Oracle JavaScript Extension Toolkit, React JS, Bootstrap, jQuery, CSS} \\
+     \textbf{ORM Tools}{: JPA, EclipseLink} \\
+     \textbf{Development \& Deployment Tools}{: Jenkins, Maven, Gradle, Oracle Weblogic, AWS} \\
+    }}
+ \end{itemize}
+
+\section{Achievements}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \resumeItemListStart
+        \resumeItem{Finalist in the Smart India Hackathon, outperforming 1,000+ participants in a nationwide event.}
+        \resumeItem{Solved 300+ DSA problems on Leetcode, Hackerrank, and GeeksforGeeks, achieving a comprehensive understanding of algorithm optimization and data structure utilization techniques.}
+    \resumeItemListEnd
+ \end{itemize}
+ \section{Certifications}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+  \resumeItemListStart
+         \resumeItem{Natural Language Processing (IIT Kharagpur) - {\href{https://drive.google.com/file/d/1eVCZ9WZObIYcQsudv1x0DM3JF6qq12dB/view} {Link}}}
+          \resumeItem{Deep Learning (IIT Madras) - {\href{https://drive.google.com/file/d/1A3WLZnAB3Y2RvlBUyR4ilQ2rBw8ryxgH/view} {Link}}}
+    \resumeItemListEnd
+ \end{itemize}
+
+%-------------------------------------------
+\end{document}

@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "queue": "cpp",
+        "vector": "cpp",
+        "iostream": "cpp",
+        "stack": "cpp",
+        "set": "cpp",
+        "unordered_set": "cpp",
+        "xhash": "cpp",
+        "xutility": "cpp",
+        "xtree": "cpp",
+        "utility": "cpp",
+        "ostream": "cpp",
+        "algorithm": "cpp"
+    }
+}

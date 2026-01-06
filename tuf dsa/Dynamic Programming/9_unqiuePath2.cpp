@@ -1,0 +1,115 @@
+#include<iostream>
+#include<queue>
+#include<cstring>
+#include<climits>
+#include<math.h>
+using namespace std;
+
+int mod = (int) 2e9+7;
+
+int recursion(vector<vector<int>>& grid, int i, int j){
+    //new condition for obstacle
+    if(i>0 && j>0 && grid[i][j]==1){
+        return 0;
+    }
+    if(i==0 && j==0){
+        return 1;
+    }
+    if(i<0 || j<0){
+        return 0;
+    }
+    int up = recursion(grid, i-1, j);
+    int left = recursion(grid, i, j-1);
+    return (up+left)%mod;
+}
+
+int memo(vector<vector<int>>& grid, int i, int j, vector<vector<int>>& dp){
+    //new condition for obstacle
+    if(i>0 && j>0 && grid[i][j]==1){
+        return 0;
+    }
+    if(i==0 && j==0){
+        return 1;
+    }
+    if(i<0 || j<0){
+        return 0;
+    }
+    if(dp[i][j]!=-1){
+        return dp[i][j];
+    }
+    int up = memo(grid, i-1, j, dp);
+    int left = memo(grid, i, j-1, dp);
+    return dp[i][j]=(up+left)%mod;
+}
+
+int tab(vector<vector<int>>& grid, int m, int n){
+    vector<vector<int>> dp(m, vector<int>(n,-1));
+    dp[0][0] = 1;
+    for(int i=0; i<m; i++){
+        for(int j=0; j<n; j++){
+             //new condition for obstacle
+            if(i>0 && j>0 && grid[i][j]==1){
+                dp[i][j] = 0;
+                continue;
+            }
+            if(i==0 && j==0){   //only for 0,0
+                continue;
+            }
+            else{
+                int up = 0;
+                int left = 0;
+                if(i>0){
+                    up = dp[i-1][j];
+                }
+                if(j>0){
+                    left = dp[i][j-1];
+                }
+                dp[i][j] = (up+left)%mod;
+            }
+        }
+    }
+    return dp[m-1][n-1];
+}
+
+int tab_spaceOp(vector<vector<int>>& grid, int m, int n){
+    vector<int> prev(n, 0);
+    for(int i=0; i<m; i++){
+        vector<int> curr(n, 0);
+        for(int j=0; j<n; j++){
+            //new condition for obstacle
+            if(i>0 && j>0 && grid[i][j]==1){
+                curr[j] = 0;
+                continue;
+            }
+            if(i==0 && j==0){   //only for 0,0
+                curr[j] = 1;
+            }
+            else{
+                int up = 0;
+                int left = 0;
+                if(i>0){
+                    up = prev[j];
+                }
+                if(j>0){
+                    left = curr[j-1];
+                }
+                curr[j] = up+left;
+            }
+        }
+        prev = curr;
+    }
+    return prev[n-1];
+}
+
+
+int main(){
+    vector<vector<int>> grid = {{0,0,0},{0,1,0},{0,0,0}};
+    int m = grid.size();
+    int n = grid[0].size();
+    vector<vector<int>> dp(m, vector<int>(n,-1));
+    cout<<"Recursion: "<<recursion(grid, m-1,n-1)<<endl;
+    cout<<"Memoization: "<<memo(grid, m-1,n-1,dp)<<endl;
+    cout<<"Tabulation: "<<tab(grid,m,n)<<endl;
+    cout<<"Tabulation + Space Optimization: "<<tab_spaceOp(grid,m,n)<<endl;
+
+}

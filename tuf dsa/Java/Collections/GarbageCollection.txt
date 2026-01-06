@@ -1,0 +1,89 @@
+Java Garbage Collection:
+
+When objects are initialsed, they are stored in heap (young generation heap).
+
+Mark & Sweep:
+Objects which has no references are marked to be removed.
+Once all objects are scanned, marked objects are sweeped out.
+
+Also, objects which are there for a longer time are move to old generation heap.
+Mark & sweep will be performed on old gen heap less frequently.
+
+
+
+Static vs Non Static:
+For Non Static classes, we can only create object of class to call its methods or variables.
+We cannot call Class.method()  directly.
+
+But if we have to maintain the count of cats for Cat class, we will declare it as
+'private static int catCount = 0;' (we can update it via constructor)
+This value will be shared among all objects of class. This will be attached to class and not object.
+Also, we can create 'public static getCatCount()' method, so that ClassName can use this method to fetch catCount.
+We cannot directly access catCount variable since it is private.
+e.g. Cat catobj = new Cat();
+Cat.getCatCount();
+
+Inside a static method, we cannot use/access non static variables.
+But we can access static variables inside non static method.
+
+'public static int final MAX_LIVES = 9;'
+This variable can be directly accessed by ClassName.
+
+
+
+Multiple Inheritance is not allowed in java. Class A extends B,C    X
+Multiple interface is allowed in java.  Class A extends B implements ifc1, ifc2, ifc3
+
+
+
+Optional:
+Instead of returning a object/null from a method, we will use optional which will handle null.
+Optional is like a container, if method returns object, it will store it, otherwise if null, it will store empty optional.
+
+Optional<Cat> optionalCat = findCatByName("Stanza");
+if(optionalCat.isPresent()){
+    optionalCat.get().getAge();         //.get() will return actual object
+}
+else{
+    //handle data not present in db
+}
+
+//Other way
+Cat myCat = optionalCat.orElse(new Cat("UNKNOWN",0));
+//Optional have Many other methods
+
+
+
+String are immutable.
+String are thread safe.
+We have string pool, if two variable have same string, then they will both point to one string address in string pool.
+If we update value of one variable, new string address is created in pool and that variable will point to new address.
+
+String var1 = "test"
+String var2 = "test"
+
+var1, var2 --> test
+
+var1 = "change"
+
+var1 --> change
+var2 --> test
+
+
+
+
+Java is always pass by value.
+i.e pass references by value
+
+
+
+
+
+We can implement multithreading via
+1) Extending Thread Class
+2) Implementing Runnable Interface (Here we have to create Thread object in main class and pass customClass object (which extends Runnable) as argument, then threadObj.start())
+
+.start(): to trigger a thread
+Any exception in one thread will not affect any other thread or main Function
+Any exception in main Function will not affect any threads.
+

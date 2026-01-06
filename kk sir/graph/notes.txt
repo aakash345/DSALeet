@@ -1,0 +1,3 @@
+Depending on question & constraints, calculate if (n*n) is greater or (n+m) is greater.
+If (n*n) is greater and (n+m) is lesser, then use adjacency list.
+If (n+m) is greater (if more edges less nodes, dense graph) and (n*n) is lesser, then use matrix representation.

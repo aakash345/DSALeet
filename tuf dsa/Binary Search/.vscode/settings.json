@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "unordered_map": "cpp",
+        "vector": "cpp",
+        "climits": "cpp",
+        "algorithm": "cpp",
+        "ostream": "cpp"
+    }
+}

@@ -1,0 +1,61 @@
+Hi, I want to update my resume to maximize ATS score.
+I will be sharing my resume content, I want you to update it accordingly.
+Every content should have numbers like how much efficient it was, how many users it impacted, etc.
+You should also include Oracle FSGIU Pacesetter Spark Award as achievement.
+You should also include AWS services where you think you can adjust in internship or projects section. Refer contents from AWS Certified Cloud Practitioner course.
+
+I will be sharing my resume content next.
+
+-------Education--------
+Thakur College of Engineering & Technology
+Bachelor of Engineering in Computer Science, Honors in Artificial Intelligence
+
+Mumbai, India
+Aug 2019– May 2023
+
+------Experience--------
+Oracle
+Software Engineer– Full Stack Developer
+June 2023– Present
+Mumbai, India
+• Engineered comprehensive retail and corporate banking solutions for Banking Clients HDFC, Natixis, and YES
+Bank in the Oracle Banking Digital Experience (OBDX) team.
+• Designed functionality for seamless dashboard switching, integrated REST APIs for account data retrieval,
+streamlined performance to manage 1,000+ bulk accounts, and reduced data retrieval time by 25%.
+• Spearheaded end-to-end development of onboarding and transaction monitoring systems, leveraging REST APIs to evaluate transaction risks, decreasing fraudulent activities by 40%.
+
+MDR Consultants
+Software Development Intern
+Dec 2022– April 2023
+Mumbai, India
+• Created and maintained Django-based web applications for automating document workflows, enhancing operational efficiency. Deployed scalable applications on AWS, ensuring secure and reliable operations.
+• Diagnosed and resolved system bottlenecks, increasing application performance by over 30%
+
+--------Projects-----------
+Pet Ambience | Python, Django, React, PostgreSQL, BERT, Heroku
+• Designed a full-stack platform for pet adoption, caretaking, and product sales, acquiring 150+ users in the first month. Incorporated a real-time chat feature using a fine-tuned BERT model, achieving 95% profanity moderation accuracy. Built a scalable backend using Django and PostgreSQL, deploying on Heroku Cloud.
+
+Enterprise Banking Application | Java, Spring Boot, Hibernate, SQL, Git
+• Built a scalable banking system with Java and Spring Boot, enhancing transaction speed by 20%. Strengthened
+authentication with Spring Security and optimized database queries, reducing execution time by 30%.
+
+Desture | Python, Tkinter, Tensorflow, MySQL, Git, Mediapipe
+• Developed an AI model for an application that enables users to perform various daily operations on their PCs or laptops using simple gestures, creating an intuitive human-computer interaction interface.
+
+
+--------Technical Skills----------
+Languages: Java, Python, C/C++, SQL (MySQL, Oracle DB, SQL Server), JavaScript, HTML
+Frameworks & Libraries: Django, Spring, J2EE, TensorFlow, BERT
+Developer Tools: Git, Github, Subversion, Eclipse, VSCode, Postman, SoapUI, SQL Developer, TigerVNC, Burp Suite
+Web Technologies: Oracle JavaScript Extension Toolkit, React JS, Bootstrap, jQuery, CSS
+ORM Tools: JPA, EclipseLink
+Development & Deployment Tools: Jenkins, Maven, Gradle, Oracle Weblogic, AWS
+
+-----------Achievements---------
+• Finalist in the Smart India Hackathon, outperforming 1,000+ participants in a nationwide event.
+• Solved 300+ DSA problems on Leetcode, Hackerrank, and GeeksforGeeks, achieving a comprehensive
+understanding of algorithm optimization and data structure utilization techniques.
+
+---------Certifications----------
+• Natural Language Processing (IIT Kharagpur)- Link
+• Deep Learning (IIT Madras)- Lin

@@ -1,0 +1,20 @@
+1] Interfaces:
+The Collection Interface extends the iterable interface that specifies an iterator to sequentially access elements of an iterable object.
+
+Collection<E> extends: java.lang.Iterable<E> as interface
+
+Below ds interface extends Collection as interface:
+1) List
+2) Queue -> Deque
+3) Set -> SortedSet -> NavigableSet
+
+1) Map -> SortedMap -> NavigableMap
+
+
+2] Concrete Classes:
+Vector, ArrayList,
+LinkedList
+PriorityQueue
+HashSet, LinkedHashSet
+TreeSet
+

@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "iostream": "cpp",
+        "vector": "cpp",
+        "stack": "cpp"
+    }
+}

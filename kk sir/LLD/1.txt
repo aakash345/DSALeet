@@ -1,0 +1,9 @@
+SOLID PRINCIPLE
+
+1. Single Responsibility
+If we are making a class, then this class should be used for single purpose or reason.
+E.g Class Service has insertStudent, updateStudent, deleteStudent, insertCourse, updateCourse, deleteCourse methods. This is not a single Responsibility class, since it is used for both student and course.
+We should separate them into two different class (CourseService & StudentService)
+
+2. Open Closed PRINCIPLE
+Generate a class in such a way that in future if we want to alter or modify it, we can directly use the extensible form of it instead of adding it in the class.

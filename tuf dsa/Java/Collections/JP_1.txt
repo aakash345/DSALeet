@@ -1,0 +1,37 @@
+Here is my experience with the Interview Questions :
+
+Round 1: Technical
+
+This was Core Java and SQL related questions. I think interviewer asked almost all basic things
+
+Brief yourself
+Explain OOPS Concept ?
+What is Constructor overriding/overloading ?
+What is Abstraction in Detail and Explain Inheritence ?
+Explain Collection and its types ?
+Difference between LinkedList and ArrayList ?
+Difference between Map and ConcurentMap ?
+Explain how multithreading works ?
+What is difference between Procedure and Function in SQL ?
+Write a Query to return Top 5th Record of an Employee based on Salary given all required Columns are present in same Table ?
+Difference between varchar and varchar2 ?
+Types of Index in SQL ?
+Round 2 : Technical
+
+Tell me about your past projects which you worked and what technologies you have been worked in that project ?
+What is Classloader ?
+What is Caching and how can you implement your Cache ?
+How Hibernate Implements it's Caching ?
+Given a Class with same Package and Defination in 2 Separate war/ear, will those Classes Collide on deploying on same Container(Tomcat) ?
+If I load the same Class by ClassLoader, which class is going to be loaded ?
+How to Identify and Solve ThreadStuck Issue/Exceptions. ?
+How is your Experience in Debugging ?
+There were few more but didn't remember now. Will update once it comes in my mind.
+
+Round 3 : Technical + Managerial
+
+Tell me about yourself
+You are given 9 Balls of Equivalent Shape and Size but one of them Differ in it's mass, and you are given a weighing machine. In how much Minimum try you can find that Odd Ball from it.
+How you will Design Snake and Ladder Game ?
+Can you please write Code for this Game ?
+After this HR told to go to home as they are done with Technical Rounds.

@@ -1,0 +1,215 @@
+Amazon is curious about why you want to work for them specifically, how you face setbacks, and whether you’re willing to stand up for your ideas.
+
+In past 2 years, i have worked with different project leaders
+I would have to adapt and learn all of new technologies, so that i would have a progressive and dynamic execution plan for my strategy.
+
+Tell a story that's beyond my resume
+Tie it into the job description
+Give them reasons to hire you
+Structure your answer and summarize at the end
+
+Why Amazon? (Leadership principles, customer centered)
+Demonstrate you fit the companys value
+Talk about leadership principles and the companys products
+Structure and summarize
+Show you're up to date and ready for the changes ahead.
+
+
+Follow STAR/PAR theory
+How have you previosuly measured customer satisfaction? (Customer obsession)
+Deep dive into the question
+(They had some issue and you provided a solution)
+-Use SPSIL framework(Situation, Problem, solution, impact, lessons)
+-Talk about methodologies (1-1, surveys, focus groups)
+-Show that you analyze the data on the competition and the industry.
+-Be ready to dive into the details and the data
+
+Tell me about a time you struggled to meet a deadline. (Bias for Action)
+-Use SPSIL Framework
+-Amazon wants to avoid analysis paralysis
+-show you can move quickly, using specific examples.
+-Give multiple lessons learned in bias for action questions.
+
+
+Tell me about a time you were challenged in public. How did you handle it? (Having Backbone, Disagree and commit)
+-Use SPSIL Framework
+-Demonstrate that you can both listen and persuade
+-Show you're not afraid of conflict
+-Show you can work constructively with people you disagree with
+
+
+
+Tell me about a time you failed
+So why do interviewers ask about failure? Because they want to know how you react to it:
+Do you take RESPONSIBILITY when things don’t go as planned?
+Do you learn the right LESSONS?
+Do you stay POSITIVE in difficult circumstances?
+
+
+
+-------------------------
+DSA common
+Traversals, Divide & conquer, Hashmaps (Runtimes, Time complexity & limitations)
+
+Distributed Computing, OOPs
+HLD: Horizontal vs Vertical scaling, How to store large datasets and access them faster, advantages of using distributed computing
+
+
+14 Leadership Principles
+
+Here are a few examples of the kinds of questions you might be asked:
+
+Tell me about a time you faced a problem with multiple possible solutions. How did you decide what to do, and what was the outcome?
+
+Describe a time when you took a risk, made a mistake, or failed. What happened, and what did you learn from it?
+
+Share an example of when you took the lead on a project.
+
+What did you do to motivate a group or encourage collaboration on a team project?
+
+How have you used data to develop a strategy or make a decision?
+
+
+
+
+DSA Ask questions
+System Design Ask Questions
+Visio or OmniGraffle
+
+
+Data structures
+Most of the work we do involves storing and providing access to data in efficient ways. This requires a strong background in data structures.
+You’ll need to understand the inner workings of common data structures and be able to compare and contrast their usage in various applications. You’ll be expected to know the runtimes for common operations as well as how they use memory.
+
+Algorithms
+Your interview will not be focused on rote memorization of algorithms. However, having a good understanding of the most common algorithms will likely make solving some of the questions a lot easier.
+Consider reviewing common algorithms such as traversals, divide and conquer, breadth-first search vs. depth-first search and understand the trade-offs for each.
+Knowing the runtimes, theoretical limitations, and basic implementation strategies of different classes of algorithms is more important than memorizing the specific details of any given algorithm.
+
+
+Databases
+Most of the software that we write is backed by a data store. Many of the challenges tech people face arise when figuring out how to most efficiently retrieve and store data for future use.
+Amazon has been at the forefront of the non-relational DB movement. We have made Amazon Web Services such as DynamoDB available to the developer community so that they can easily leverage the benefits of non-relational databases.
+While we don’t expect any particular level of expertise with non-relational databases, you should be familiar with broad database concepts and their applications. The more you know about trade-offs between relational and non-relational databases, the better prepared you’ll be.
+
+
+Distributed computing
+Systems at Amazon have to work under very strict tolerances at a high load. While we have some internal tools that help us with scaling, it’s important to have an understanding of a few basic distributed computing concepts.
+Understanding topics such as service-oriented architectures, map-reduce, distributed caching, load balancing, and others, will help you formulate answers to some of the more complicated distributed architecture questions you might encounter.
+
+
+Operating systems
+You won’t need to know how to build your own operating system from scratch, but you should be familiar with some OS topics that can affect code performance (e.g. memory management, processes, threads, synchronization, paging, and multithreading).
+
+
+Internet topics
+We expect our engineers to be familiar with the fundamentals of how the internet works. Brush up on how browsers function at a high level, from DNS lookups and TCP/IP, to socket connections.
+Having a solid understanding of the fundamentals of how the worldwide web works is a requirement.
+
+
+
+Uncovering requirements and considering evolution of the situation.
+Implementing a first pass of the design and covering all requirements.
+Enhancing the solution, and when satisfied that the original requirements are met, seeking out more requirements to show how your solution evolves when requirements change.
+
+
+https://www.amazon.jobs/en/software-development-interview-prep?INTCMPID=OAAJAZ100026B#/lessons/voFh_g5SwbFdRbRu8VSWWtvh-f1g54PJ
+
+
+Tell me about a time when you uncovered a significant problem in your team. What was it and how did you communicate it to your manager and other stakeholders? What did you do to address the problem? How did you manage the impact of this problem for the rest of your team? (Earn trust)
+
+Give me an example of a tough or critical piece of feedback you received. What was it, and what did you do about it? (Earn trust)
+
+Tell me about a time when you delivered an important project under a tight deadline. What sacrifices did you have to make to meet the deadline? How did they impact the final deliverable? What was the final outcome? (Deliver results examples)
+
+Tell me about a time when you had significant, unanticipated obstacles to overcome in achieving a key goal. What was the obstacle? Were you eventually successful? (Deliver results examples)
+
+
+Describe a time when you felt strongly about something on a project, but the team decided to go in a different direction. (Have backbone; disagree and commit example)
+
+Tell me about a time when you took on something significant outside your area of responsibility. Why was it important? What was the outcome?(Ownership example)
+
+What is the coolest thing you have learned on your own that has helped you better perform your job? (Learn and be curious example)
+
+
+Tell me about a time when you have been unsatisfied with the status quo. What did you do to change it? Were you successful?(Insist on the highest standards example)
+
+
+
+
+
+---------------
+What three things you are you working on to improve your overall effectiveness?
+Give me an example of when you took an unpopular stance in a meeting with peers and your leader and you were the outlier. What was it, why did you feel strongly about it, and what did you do?
+Give me an example of a time when something you tried to accomplish and failed.
+Give me an example of a time you used customer feedback to drive improvement or innovation. What was the situation and what action did you take?
+
+
+
+
+
+Leadership Principles (14)
+Examples based on my experience: Customer Obsession, Ownership, Invent & Simplify, Are right a lot, Learn & be curious, Insist on high standards, Bias for action, Frugality, Deep dive, deliver results, Have backbone disagree and commit, Earn trust, Think Big
+
+
+
+
+LeaderShip Principles :
+1 . Tell me a time where you have taken out of your responsibility ?
+2 . Tell me a time where you worked on tight deadlines and unable to meet / how you handled it ?
+Tell me about a time when you were learning something that wasn’t part of your job. .
+
+
+
+Resume go through
+How to introduce
+How to react when someone introduces them
+what questions to ask at end of each round
+
+
+
+----------------------------------
+Online Assessment Questions
+system design with examples
+
+
+
+
+
+why microservices vs monolith
+
+Suggested areas of refresh:
+Binary search tree data.
+Scalability methods—With the architecture, there are many techniques and methods which can be used in order to customize and improve the design of a system. Some of the most widely used are: redundancy, partitioning, caching, indexing, load balancing, and queues.
+
+Be sure and research scalability concepts and technology prior to your interview such as caching, load balancing, non-relational databases, micro services and sharding.
+
+Knowledge of distributed systems, SOA, and n-tiered software architecture is very important in answering systems design questions. If you don’t work with these concepts regularly, be sure to review them.
+
+
+Build a toolbox of what data structures would be useful in common scenarios such as efficient access by key/object/position, maintaining sort order, searching, and finding maximums/minimums. Also think about edge cases where your chosen data structure may not function as intended - for example with hash-based data structures what happens when there is a hash collision, or what a degenerate binary tree looks like and why.
+
+Do you know multiple ways of resolving collisions in hash maps? Why is heap insertion O (log n)?
+
+
+
+Saturday:
+Trees Playlist
+Graph Playlist
+Stack Playlist
+Interview-> 1)sliding window maximum 2) decode ways
+Minimum Number of Platforms
+Given a string, replace each group of consecutive characters with the character and its count. If the count goes beyond 9, than start the counting again.
+Count Unreachable Pairs of Nodes in an Undirected Graph
+Sliding window
+No. of Islands Graph 
+Course Schedule
+Search in a Rotated subarray, follow up : what if the array contains duplicates 
+Max heap question 
+All questions done till now revise pattern
+Beautiful Nodes in a Graph Problem: Given an n x n adjacency matrix, find all beautiful nodes. matrix[i][j] = 1 means node i is connected to node j. A node is beautiful if: It is connected to all other nodes. No node is connected to it.
+
+Sunday:
+
+
+Monday:

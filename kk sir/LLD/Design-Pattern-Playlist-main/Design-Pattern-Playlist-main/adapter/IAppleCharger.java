@@ -1,0 +1,5 @@
+interface IAppleCharger {
+
+    void chargePhone();
+
+}

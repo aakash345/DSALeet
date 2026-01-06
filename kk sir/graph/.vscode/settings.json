@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "vector": "cpp",
+        "list": "cpp",
+        "xstring": "cpp",
+        "stack": "cpp",
+        "unordered_map": "cpp",
+        "unordered_set": "cpp",
+        "algorithm": "cpp"
+    }
+}

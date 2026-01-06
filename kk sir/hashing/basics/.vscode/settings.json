@@ -1,0 +1,11 @@
+{
+    "files.associations": {
+        "*.scss": "scss",
+        "xhash": "cpp",
+        "unordered_map": "cpp",
+        "utility": "cpp",
+        "xstring": "cpp",
+        "vector": "cpp",
+        "iostream": "cpp"
+    }
+}
